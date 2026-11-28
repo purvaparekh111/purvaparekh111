@@ -2,7 +2,7 @@
 
 I turn complex information into AI applications people can use, question and trust.
 
-My work connects document retrieval, source-grounded answers and AI workflows—with attention to what happens when information is missing, requirements change or an action needs human approval.
+My work connects document retrieval, source-grounded answers and AI workflows with attention to what happens when information is missing, requirements change or an action needs human approval.
 
 ## What I’m building
 
