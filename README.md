@@ -1,29 +1,27 @@
 # Hi, I’m Purvaa Parekh
 
-AI Engineer focused on retrieval-augmented generation, Python backends and AI workflows.
+I turn complex information into AI applications people can use, question and trust.
 
-## What I build
+My work connects document retrieval, source-grounded answers and AI workflows—with attention to what happens when information is missing, requirements change or an action needs human approval.
 
-- Document ingestion and retrieval pipelines
-- Source-grounded question-answering applications
-- AI workflows with validation and approval steps
-- APIs and interactive web applications
+## What I’m building
 
-## Featured work
+- **Grounded RAG Lab** — Document retrieval and source-grounded Q&A with Python, FastAPI and automated tests.
+- **Women Safety App** — My featured project, bringing together mobile development and personal-safety workflows.
+- **Tradex Terminal** — A market-analysis project exploring price trends and technical indicators.
+- **AI Job Hunter** — A project exploring job discovery, skill matching and application preparation.
 
-### Grounded RAG Lab
-Python and FastAPI project for document retrieval and source-grounded Q&A, with automated tests.
+[Explore my code](https://github.com/purvaparekh111/grounded-rag-lab) · [Try the portfolio demos](https://purvaa-parekh-portfolio.vercel.app/)
 
-[Explore the code](https://github.com/purvaparekh111/grounded-rag-lab)
+## How I approach engineering
 
-### Project Portfolio
-Explore my Women Safety App, Tradex Terminal and AI Job Hunter project demos.
+Start with the problem. Make the workflow clear. Test the edge cases.
 
-[View portfolio](https://purvaa-parekh-portfolio.vercel.app/)
+I care about answers that show their sources, systems that acknowledge uncertainty and actions that stay under the user’s control.
 
-## Tools
+## Toolkit
 
-Python · SQL · FastAPI · RAG · PostgreSQL · pgvector · Qdrant · n8n · JavaScript · React · Git
+Python · FastAPI · SQL · RAG · PostgreSQL · pgvector · Qdrant · n8n · JavaScript · React · Git
 
 ## Connect
 
