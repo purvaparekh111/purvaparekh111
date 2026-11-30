@@ -6,12 +6,13 @@ My work connects document retrieval, source-grounded answers and AI workflows wi
 
 ## What I’m building
 
-- **Grounded RAG Lab** — Document retrieval and source-grounded Q&A with Python, FastAPI and automated tests.
+- **[ContractPilot](https://github.com/purvaparekh111/contract-pilot)** — API contract testing with Python, FastAPI, HTTPX, OpenAPI starter cases and regression reports. [Live demo](https://contract-pilot-purvaparekh111-1360.vercel.app)
+- **[TriageDesk](https://github.com/purvaparekh111/triage-desk)** — Defect classification, investigation suggestions and human-reviewed resolution workflows. [Live demo](https://triage-desk-purvaparekh111-1360.vercel.app)
 - **Women Safety App** — My featured project, bringing together mobile development and personal-safety workflows.
 - **Tradex Terminal** — A market-analysis project exploring price trends and technical indicators.
 - **AI Job Hunter** — A project exploring job discovery, skill matching and application preparation.
 
-[Explore my code](https://github.com/purvaparekh111/grounded-rag-lab) · [Try the portfolio demos](https://purvaa-parekh-portfolio.vercel.app/)
+[Explore my code](https://github.com/purvaparekh111?tab=repositories) · [Try the portfolio demos](https://purvaa-parekh-portfolio.vercel.app/)
 
 ## How I approach engineering
 
